@@ -8,6 +8,14 @@ I'm a full-stack developer in Chennai, India, and the founder of [WebVerse Arena
 
 **[See the work](https://www.webversearena.com/work)** &nbsp;&nbsp; **[Book a free call](https://cal.com/webverse-arena/30min)** &nbsp;&nbsp; **[Email](mailto:enquiry@webversearena.com)** &nbsp;&nbsp; **[About me](https://www.webversearena.com/about/razeen-shaheed)**
 
+## Claude Code certification
+
+<a href="https://www.credly.com/badges/89b3cb9d-b7c8-498c-992b-e1b2f3f24e43" title="Claude Partner Badge - Claude Code, issued by Anthropic to Razeen Shaheed on 30 December 2026. Click to check it on Credly"><img src="assets/badge-claude-code.png" width="112" align="left" alt="Claude Partner Badge, Claude Code, issued by Anthropic"></a>
+
+**[Claude Partner Badge: Claude Code](https://www.credly.com/badges/89b3cb9d-b7c8-498c-992b-e1b2f3f24e43)**, issued to me by Anthropic on 30 December 2026 and valid until 30 June 2027. I passed eight courses and a final assessment on planning, deploying, configuring and running Claude Code for clients.
+
+<br clear="left">
+
 ## Awards and recognition
 
 <p>
