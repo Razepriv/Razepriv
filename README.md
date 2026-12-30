@@ -8,6 +8,18 @@ I'm a full-stack developer in Chennai, India, and the founder of [WebVerse Arena
 
 **[See the work](https://www.webversearena.com/work)** &nbsp;&nbsp; **[Book a free call](https://cal.com/webverse-arena/30min)** &nbsp;&nbsp; **[Email](mailto:enquiry@webversearena.com)** &nbsp;&nbsp; **[About me](https://www.webversearena.com/about/razeen-shaheed)**
 
+## Awards and recognition
+
+<p>
+  <a href="https://www.csslight.com/website/75854/WebVerse-Arena" title="CSS Light, Featured of the Day, 24 December 2026, for the WebVerse Arena website. Click to see it on CSS Light"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-award-csslight-dark.svg"><img src="assets/box-award-csslight-light.svg" width="165" alt="CSS Light: Featured of the Day, 24 December 2026"></picture></a>
+  <a href="https://orpetron.com/sites/webverse-arena/" title="Orpetron, Free Winner, 28 December 2026, for the WebVerse Arena website. Scores: usability 7.4, design 7.3, development 7.4. Click to see it on Orpetron"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-award-orpetron-dark.svg"><img src="assets/box-award-orpetron-light.svg" width="165" alt="Orpetron: Free Winner, 7.4 / 10, 28 December 2026"></picture></a>
+  <a href="https://threejsresources.com/showcase/the-valley-of-creation" title="Three.js Resources, Community Pick, December 2026, for The Valley of Creation, a 3D world you can fly through. Click to see it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-award-threejs-dark.svg"><img src="assets/box-award-threejs-light.svg" width="165" alt="Three.js Resources: Community Pick, December 2026"></picture></a>
+  <a href="https://wdawards.com/web/owtset" title="WD Awards nominee, 25 December 2026, for the Owtset website. Click to see it on WD Awards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-award-owtset-dark.svg"><img src="assets/box-award-owtset-light.svg" width="165" alt="WD Awards: Nominee: Owtset, 25 December 2026"></picture></a>
+  <a href="https://wdawards.com/web/knoqra" title="WD Awards nominee, 25 December 2026, for the Knoqra website. Click to see it on WD Awards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-award-knoqra-dark.svg"><img src="assets/box-award-knoqra-light.svg" width="165" alt="WD Awards: Nominee: Knoqra, 25 December 2026"></picture></a>
+</p>
+
+**Speaker, SREday Chennai**, 5 December 2026: [Beyond Deployment: Reliability, Security and Uptime in AI-Powered SaaS](https://sreday.com/2026-chennai-q4/Razeen_Shaheed_Attunefy_Beyond_Deployment_Reliability__Security_and_Uptime_in_AIPowered_SaaS)
+
 ## Startups I'm working on
 
 <p>
@@ -27,6 +39,21 @@ I'm a full-stack developer in Chennai, India, and the founder of [WebVerse Arena
   <a href="https://github.com/Razepriv/Build-Delivery-MCP-Server" title="Build Delivery MCP: names Android and iOS builds from their real metadata and sends them to the right chat. TypeScript, MCP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-build-delivery-dark.svg"><img src="assets/box-build-delivery-light.svg" width="165" alt="Build Delivery: Sends app builds to the right chat"></picture></a>
   <a href="https://github.com/Razepriv/voylo" title="VAYLO: a prototype voice ledger for small businesses in India. Say a sale or an expense out loud in any of six languages. Python, TypeScript, Docker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-vaylo-dark.svg"><img src="assets/box-vaylo-light.svg" width="165" alt="VAYLO: A ledger you talk to, in six languages"></picture></a>
 </p>
+
+## Open-source contributions
+
+**220 pull requests merged into ten open-source projects** by their maintainers, as of 30 December 2026. Click a number to read the work.
+
+| Project | What it is | Merged |
+| :-- | :-- | --: |
+| **[stdlib](https://github.com/stdlib-js/stdlib)** | Numerical library for JavaScript and TypeScript | [117](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv) |
+| **[SchemaStore](https://github.com/SchemaStore/schemastore)** | JSON schemas that code editors use to check config files | [38](https://github.com/SchemaStore/schemastore/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv) |
+| **[typeshed](https://github.com/python/typeshed)** | Type information for Python and its popular packages | [32](https://github.com/python/typeshed/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv) |
+| **[KiCAD MCP Server](https://github.com/mixelpixx/KiCAD-MCP-Server)** | Lets AI assistants design circuit boards | [16](https://github.com/mixelpixx/KiCAD-MCP-Server/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv) |
+| **[tRPC](https://github.com/trpc/trpc)** | Typesafe APIs for TypeScript | [6](https://github.com/trpc/trpc/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv) |
+| **[nod by n8n](https://github.com/n8n-io/nod)** | Open-source personal AI agent | [3](https://github.com/n8n-io/nod/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv) |
+
+Also two each in [WordPress Gutenberg](https://github.com/WordPress/gutenberg/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv), [Taskcluster](https://github.com/taskcluster/taskcluster/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv), [Neo.mjs](https://github.com/neomjs/neo/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv) and [Mosaico](https://github.com/mosaico-labs/mosaico/pulls?q=is%3Apr+is%3Amerged+author%3ARazepriv).
 
 ## What I do
 
